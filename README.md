@@ -18,7 +18,7 @@ If you're curious about how data flows in real-time pipelines, this simple proje
 | `producer/`            | Python app that generates and sends mock user data to Kafka                |
 | `clickhouse-setup.sql` | SQL file to set up Kafka engine table, target table, and materialized view |
 | `docker-compose.yml`   | Docker setup to run Kafka, Zookeeper, and ClickHouse                       |
-| `screenshots/`         | Visual proof — architecture diagram, Kafka topic, ClickHouse output        |
+| `screenshots/`         | Visual proof - architecture diagram, Kafka topic, ClickHouse output        |
 | `README.md`            | You're reading it! 📖                                                      |
 
 ---
@@ -100,7 +100,7 @@ Check the `screenshots/` folder to see example output from ClickHouse CLI and Ka
 
 ## 🙌 Thanks To
 
-* [ClickHouse](https://clickhouse.com/docs/en/) — the insanely fast OLAP database
+* [ClickHouse](https://clickhouse.com/docs/en/) - the insanely fast OLAP database
 * [Confluent Kafka Python](https://docs.confluent.io/platform/current/clients/confluent-kafka-python/html/index.html)
 * Open-source communities for Kafka + ClickHouse integration examples
 
@@ -114,7 +114,7 @@ Associate Data Engineer Intern
 
 ---
 
-> Building in public — one stream at a time ⚙️
+> Building in public - one stream at a time ⚙️
 
 ---
 
